@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-054926-2FE9-ExponentialRarityOfWeakSaturation",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "26a7f1f66856121525a7e886d4a81a3a32a8fafe09b201ea1c1fbd259feda31a",
+      "source": {
+        "revision": "38c07601f2fa38fe6e6b07d5644b08e7502b2b39",
+        "path": "README.md",
+        "sha256": "9eead35565e7bf6ab0db88962cbdcd395811ee78e80eceff00b1cd5621316542",
+        "authors": [
+          "Oren Dubin",
+          "Yuval Peled"
+        ],
+        "locator": "p. 4, Theorem 1.6",
+        "prior_credit": "Dubin and Peled prove Theorem 1.6 in Section 5."
+      },
+      "reading": {
+        "en": {
+          "statement": "For some $\\rho>0$ depending only on $d$, for all sufficiently large $n$ this class is nonempty and the probability of reaching the complete graph by adding one edge at a time, each completing a new $K_{d+2}$, is at most $e^{-\\rho n}$.",
+          "title": "Exponential rarity of weak saturation among minimally rigid graphs",
+          "value": "The estimate quantifies the scarcity of weak saturation even under minimal rigidity."
+        },
+        "zh": {
+          "statement": "存在仅依赖于 $d$ 的 $\\rho>0$，使得对充分大的 $n$，该图类非空，且能逐条补边至完全图并在每一步形成新 $K_{d+2}$ 的概率至多为 $e^{-\\rho n}$。",
+          "title": "极小刚性图中弱饱和图的比例指数衰减",
+          "value": "该估计量化了弱饱和性在极小刚性图中的稀有程度。"
+        }
+      }
+    }
+  }
 }
