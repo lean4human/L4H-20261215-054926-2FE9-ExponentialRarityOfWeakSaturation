@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "26a7f1f66856121525a7e886d4a81a3a32a8fafe09b201ea1c1fbd259feda31a",
-      "source": {
-        "revision": "38c07601f2fa38fe6e6b07d5644b08e7502b2b39",
-        "path": "README.md",
-        "sha256": "9eead35565e7bf6ab0db88962cbdcd395811ee78e80eceff00b1cd5621316542",
-        "authors": [
-          "Oren Dubin",
-          "Yuval Peled"
-        ],
-        "locator": "p. 4, Theorem 1.6",
-        "prior_credit": "Dubin and Peled prove Theorem 1.6 in Section 5."
-      },
       "reading": {
         "en": {
           "statement": "For some $\\rho>0$ depending only on $d$, for all sufficiently large $n$ this class is nonempty and the probability of reaching the complete graph by adding one edge at a time, each completing a new $K_{d+2}$, is at most $e^{-\\rho n}$.",
@@ -36,7 +23,44 @@
           "title": "极小刚性图中弱饱和图的比例指数衰减",
           "value": "该估计量化了弱饱和性在极小刚性图中的稀有程度。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The threshold may exceed all small graph orders.",
+        "correspondence": {
+          "conclusion": "For some $\\rho>0$ depending only on $d$, for all sufficiently large $n$ this class is nonempty and the probability of reaching the complete graph by adding one edge at a time, each completing a new $K_{d+2}$, is at most $e^{-\\rho n}$.",
+          "correspondence": "Multiply the uniform probability bound by the positive class size. The subtype of increasing adjacent pairs counts each edge once.",
+          "definitions": "Fix $d\\ge2$. Choose a graph uniformly among labelled simple graphs on $n$ vertices with $dn-\\binom{d+1}2$ edges whose rigidity matrix has rank $dn-\\binom{d+1}2$ at every placement in $\\mathbb R^d$ with algebraically independent coordinates over $\\mathbb Q$.",
+          "hypotheses": "Writing r as d plus two preserves the full range.",
+          "reviewer": "site-review-nGTSA3Cm-l5FSUXjoRXBrhQD0GzbItL1JQOWmgosc7s",
+          "scope": "p. 4, Theorem 1.6",
+          "source_statement": "Theorem1.6. Fix r≥4 and set d= r−2. Let Gbe chosen uniformly from the minimally\nd-rigid graphs on the labelled vertex set [n]. Then there exists a constant ρ= ρ(r) > 0\nsuch that for all sufficiently large n,\nPr G is Kr-weakly saturated ≤e−ρn\n."
+        },
+        "dependencies": "Matrix rank, algebraic independence, finite cardinality and real exponential.",
+        "domains": "Labelled finite simple graphs and real placements.",
+        "evidence": {
+          "audit_sha256": "3190661c2b2c28a86509d2e2faac294ef077f397d29e1d84ae1ea5272111f327",
+          "owner_pull_request": 1,
+          "proposal_sha256": "af50278acc9b24fbe0fabf60bb9426cb3472dc75deb9cd19f84baa8a646b7e21"
+        },
+        "nonvacuity": "Start with a simplex and attach vertices to d simplex vertices. Generic positions make the new d constraints independent.",
+        "preparer": "site-publication-38c07601f2fa38fe6e6b07d5644b08e7502b2b39",
+        "reviewer": "site-review-nGTSA3Cm-l5FSUXjoRXBrhQD0GzbItL1JQOWmgosc7s",
+        "source_sha256": "9eead35565e7bf6ab0db88962cbdcd395811ee78e80eceff00b1cd5621316542",
+        "target_digest": "26a7f1f66856121525a7e886d4a81a3a32a8fafe09b201ea1c1fbd259feda31a"
+      },
+      "source": {
+        "authors": [
+          "Oren Dubin",
+          "Yuval Peled"
+        ],
+        "locator": "p. 4, Theorem 1.6",
+        "path": "README.md",
+        "prior_credit": "Dubin and Peled prove Theorem 1.6 in Section 5.",
+        "revision": "38c07601f2fa38fe6e6b07d5644b08e7502b2b39",
+        "sha256": "9eead35565e7bf6ab0db88962cbdcd395811ee78e80eceff00b1cd5621316542"
+      },
+      "state": "ready",
+      "target_digest": "26a7f1f66856121525a7e886d4a81a3a32a8fafe09b201ea1c1fbd259feda31a"
     }
   }
 }

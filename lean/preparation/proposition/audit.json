@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "No small order is constrained since the threshold is existential and can be taken above simplex size.",
+      "clause": "rigidprobability",
+      "conclusion": "The count inequality is the displayed probability estimate multiplied by the positive size of the sampling class.",
+      "definitions": "The ratio under uniform sampling is represented by the count of completing graphs divided by the number of minimally rigid graphs.",
+      "dependencies": "The proof compares core-atomic families with minimally rigid cores and uses the core concentration estimate.",
+      "hypotheses": "The sampling class uses exact edge count and generic full rank on a fixed labelled vertex set and is nonempty above the threshold.",
+      "nonvacuity": "A fixed simplex followed by each new vertex joined to d older vertices supplies a minimal rigid graph in arbitrarily large orders.",
+      "quantifiers": "For each fixed dimension at least two a positive exponential rate and a sufficiently large order threshold are required.",
+      "scope_and_credit": "Dubin and Peled state the exponentially small upper bound in Theorem 1.6 and prove it on page sixteen.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "af50278acc9b24fbe0fabf60bb9426cb3472dc75deb9cd19f84baa8a646b7e21",
+  "repository": "lean4human/L4H-20261215-054926-2FE9-ExponentialRarityOfWeakSaturation",
+  "reviewer_operation": "site-review-nGTSA3Cm-l5FSUXjoRXBrhQD0GzbItL1JQOWmgosc7s",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "For each fixed dimension at least two a positive exponential rate and a sufficiently large order threshold are required. The count inequality is the displayed probability estimate multiplied by the positive size of the sampling class. The proof compares core-atomic families with minimally rigid cores and uses the core concentration estimate. Dubin and Peled state the exponentially small upper bound in Theorem 1.6 and prove it on page sixteen.",
+  "source_digest": "9eead35565e7bf6ab0db88962cbdcd395811ee78e80eceff00b1cd5621316542",
+  "target_id": "proposition"
+}
